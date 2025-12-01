@@ -11,7 +11,6 @@ public class GameModel {
     private final int playerCount;
     private final Map<String, PlayerThread> players = new HashMap<>();
 
-
     public GameModel(BoardModel board, int playerCount) {
         this.board = board;
         this.playerCount = playerCount;

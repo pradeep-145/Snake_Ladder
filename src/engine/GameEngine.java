@@ -15,6 +15,10 @@ public class GameEngine {
     private int matches;
     private static final GameEngine engine = new GameEngine();
 
+    private GameEngine(){
+    }
+
+
     public static GameEngine getInstance() {
         return engine;
     }
@@ -28,7 +32,7 @@ public class GameEngine {
 
         ExecutorService executorService = Executors.newCachedThreadPool();
         for (int i = 0; i < matches; i++) {
-
+            
             int finalI = i;
             executorService.submit(() -> {
                 System.out.println("Game : " + finalI);
